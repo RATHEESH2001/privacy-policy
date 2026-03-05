@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy</title>
+    <title>Privacy Policy - JSSSNL MBOOK</title>
     <style>
         :root {
             --primary-color: #2c3e50;
@@ -11,6 +11,7 @@
             --text-color: #333;
             --light-bg: #f8f9fa;
             --border-color: #e9ecef;
+            --danger-color: #e74c3c;
         }
 
         * {
@@ -51,12 +52,6 @@
             font-weight: 500;
         }
 
-        .last-updated {
-            margin-top: 10px;
-            color: #666;
-            font-size: 0.9rem;
-        }
-
         .content {
             background: #fff;
             padding: 30px;
@@ -91,8 +86,16 @@
             border-radius: 4px;
         }
 
-        .highlight-box h4 {
-            color: var(--primary-color);
+        .warning-box {
+            background-color: #fff5f5;
+            border-left: 4px solid var(--danger-color);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .warning-box h4 {
+            color: var(--danger-color);
             margin-bottom: 10px;
             font-size: 1.1rem;
         }
@@ -116,6 +119,28 @@
             border-top: 1px solid var(--border-color);
             font-size: 0.9rem;
             color: #666;
+        }
+
+        .contact-info {
+            background-color: var(--light-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .contact-info h4 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .email-link {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .email-link:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 768px) {
@@ -145,11 +170,15 @@
     <div class="container">
         <header>
             <h1>Privacy Policy</h1>
-            <div class="subtitle">Your Privacy Matters</div>
-            <div class="last-updated">Last Updated: March 2026</div>
+            <div class="subtitle">JSSSNL - MBOOK</div>
         </header>
 
         <div class="content">
+            <div class="section">
+                <h2>Welcome</h2>
+                <p>Welcome to JSSSNL - MBOOK. This Privacy Policy outlines how we collect, use, and protect your information when you use the JSSSNL - MBOOK mobile application ("App").</p>
+            </div>
+
             <div class="section">
                 <h2>Payments and Financial Transactions</h2>
                 <p>Our application allows users to add funds to their account and make payments for applicable dues through the app. To facilitate these transactions securely, we use trusted third-party payment service providers.</p>
@@ -189,48 +218,67 @@
             </div>
 
             <div class="section">
-                <h2>How We Use Your Information</h2>
-                <p>We use the information we collect for various purposes, including:</p>
-                <ul>
-                    <li>Providing, maintaining, and improving our services</li>
-                    <li>Processing payments and managing your account</li>
-                    <li>Communicating with you about your account and our services</li>
-                    <li>Responding to your comments, questions, and providing customer support</li>
-                    <li>Monitoring and analyzing usage patterns and trends</li>
-                    <li>Detecting, preventing, and addressing technical issues</li>
-                    <li>Ensuring the security and integrity of our services</li>
-                </ul>
+                <h2>Use of Information</h2>
+                <p>We utilize Device Information and your mobile number to maintain the App's functionality and enhance your user experience.</p>
+                
+                <p>Your encrypted User Identification (e.g., unique ID and mobile number) helps us link your device to your account and personalize the services provided within the App.</p>
+                
+                <p>Your information is never sold or shared with third parties for marketing purposes.</p>
             </div>
 
             <div class="section">
-                <h2>Data Security</h2>
-                <p>We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, please note that no method of transmission over the internet or method of electronic storage is 100% secure.</p>
+                <h2>Firebase Services</h2>
                 
-                <p>While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.</p>
+                <h3>Firebase Analytics</h3>
+                <p>Firebase Analytics collects general location data based on the device's IP address. It doesn't require precise location permissions unless specifically enabled for advanced features.</p>
+
+                <h3>Firebase Cloud Messaging (FCM)</h3>
+                <p>We use FCM to deliver push notifications. While FCM may utilize location data, this occurs rarely and is not the default behavior.</p>
             </div>
 
             <div class="section">
-                <h2>Your Rights</h2>
-                <p>You have certain rights regarding your personal information, including the right to:</p>
-                <ul>
-                    <li>Access and receive a copy of your personal information</li>
-                    <li>Rectify inaccurate personal information</li>
-                    <li>Request deletion of your personal information</li>
-                    <li>Restrict or object to the processing of your personal information</li>
-                    <li>Data portability</li>
-                </ul>
-                
-                <p>To exercise these rights, please contact us using the information provided below.</p>
+                <h2>Security Measures</h2>
+                <p>JSSSNL - MBOOK takes the security of your information seriously. All data transferred to and from our servers is encrypted using advanced encryption standards. Our systems adhere to robust, industry-standard security protocols to safeguard your data from unauthorized access or misuse.</p>
+            </div>
+
+            <div class="section">
+                <h2>Data Retention</h2>
+                <p>We retain your encrypted User Identification data as long as your JSSSNL - MBOOK account remains active. Once your account is closed, your data is deleted in accordance with our data retention policies.</p>
+            </div>
+
+            <div class="section">
+                <h2>Changes to This Privacy Policy</h2>
+                <p>This Privacy Policy may be updated periodically to reflect changes in our practices or legal requirements. Updates will be communicated through the App. We recommend reviewing this Privacy Policy regularly.</p>
             </div>
 
             <div class="section">
                 <h2>Contact Us</h2>
-                <p>If you have any questions about this Privacy Policy, please contact us:</p>
-                <ul>
-                    <li>By email: privacy@example.com</li>
-                    <li>By visiting our website: www.example.com/contact</li>
-                    <li>By mail at: Privacy Department, Example Company, 123 Privacy Street, Privacy City, PC 12345</li>
-                </ul>
+                <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+                
+                <div class="contact-info">
+                    <h4>Email:</h4>
+                    <p><a href="mailto:customercare@jaisaissnidhilimited.com" class="email-link">customercare@jaisaissnidhilimited.com</a></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Account Deletion Disclaimer</h2>
+                <div class="warning-box">
+                    <h4>Important Notice</h4>
+                    <p>The App does not currently support in-app account deletion. To delete your JSSSNL - MBOOK account, please contact customer support at <a href="mailto:customercare@jaisaissnidhilimited.com" class="email-link">customercare@jaisaissnidhilimited.com</a>.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Do Not Disturb (DND) Policy</h2>
+                <p>To opt out of receiving SMS or email alerts, email us at:</p>
+                
+                <div class="contact-info">
+                    <h4>Email:</h4>
+                    <p><a href="mailto:admin@jaisaissnidhilimited.com" class="email-link">admin@jaisaissnidhilimited.com</a></p>
+                </div>
+                
+                <p>Include your registered mobile number in the request, and we will promptly update our records to exclude you from future alerts.</p>
             </div>
 
             <div class="footer-note">
